@@ -1,0 +1,11 @@
+CREATE DATABASE baitap4_ss2;
+USE baitap4_ss2;
+
+CREATE TABLE USERS (
+	user_id INT AUTO_INCREMENT PRIMARY KEY,
+    user_name VARCHAR(50),
+    user_phone INT UNIQUE
+);
+
+ALTER TABLE USERS
+MODIFY user_phone CHAR(11);
